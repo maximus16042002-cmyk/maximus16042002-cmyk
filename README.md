@@ -1,7 +1,7 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Nitish%20Amritraj&fontColor=ffffff&fontSize=48&fontAlignY=36&desc=Web%20%26%20Android%20developer%20%C2%B7%20Software%20testing&descSize=18&descAlignY=58" width="100%" alt="Nitish Amritraj" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Nitish%20Amritraj&fontColor=ffffff&fontSize=48&fontAlignY=36&desc=Web%20and%20Android%20developer%20-%20Software%20testing&descSize=18&descAlignY=58" width="100%" alt="Nitish Amritraj" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=3BA7B8&center=true&vCenter=true&width=560&lines=Final-year+BCA+student+%40+Mount+Carmel+College;I+build+web+and+Android+apps;...and+I+test+them+properly;28+merged+PRs+to+RayTrace+(open+source)" alt="typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=3BA7B8&center=true&vCenter=true&width=620&lines=Final-year+BCA+%40+Mount+Carmel+Deemed+to+be+University;I+build+web+and+Android+apps;...and+I+test+them+properly;28+merged+PRs+to+RayTrace+(open+source)" alt="typing intro" />
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 
 ### 👋 About me
 
-- 🎓 Final-year **BCA** student at **Mount Carmel College, Bengaluru** (graduating June 2027), originally from Madurai
+- 🎓 Final-year **BCA** student at **Mount Carmel (Deemed to be University), Bengaluru** (graduating June 2027), originally from Madurai
 - 🛠️ I build **web apps** (React) and **Android apps** (Kotlin, Jetpack Compose)
 - 🧪 I care a lot about **testing**: unit, end-to-end, security rules and accessibility checks
 - 🌱 Right now: AI Web Development intern at **InAmigos Foundation**
